@@ -21,6 +21,8 @@ Dopracowano ostateczną koncepcję systemu chłodzenia oraz określono sposób r
 - [ ] Implementacja komunikacji szeregowej przez USB.
 - [ ] Implementacja funkcji after-cooling oraz obsługi stanów alarmowych.
 - [ ] Opracowanie aplikacji do zdalnego monitorowania i sterowania za pomocą Wi-Fi.
+- [ ] Implementacja funkcji rejestrowania danych pomiarowych oraz ich eksportu do pliku CSV.
+- [ ] Realizacja wizualizacji przebiegów temperatury i prędkości obrotowych wentylatorów w czasie rzeczywistym.
 - [ ] Wykonanie konstrukcji mechanicznej mocującej wentylatory.
 - [ ] Przeprowadzenie testów kompletnego systemu chłodzenia.
 

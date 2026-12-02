@@ -10,3 +10,17 @@ Zmodyfikowano koncepcję układu pomiarowego, rezygnując z dodatkowego przetwor
 ### Tydzień 30 listopada - 6 grudnia 2026 r.
 Dopracowano ostateczną koncepcję systemu chłodzenia oraz określono sposób realizacji poszczególnych funkcjonalności. Opracowano kompletny schemat elektryczny układu w środowisku KiCad. Obecnie oczekuje się na pozyskanie elementów niezbędnych do rozpoczęcia budowy prototypu, jego uruchomienia oraz testowania oprogramowania.
 
+## Aktualne cele projektowe
+
+- [ ] Pozyskanie elementów niezbędnych do budowy prototypu.
+- [ ] Uruchomienie i przetestowanie sterowania pojedynczym wentylatorem za pomocą PWM.
+- [ ] Realizacja pomiaru rzeczywistej prędkości obrotowej wentylatora.
+- [ ] Uruchomienie i weryfikacja pomiaru temperatury za pomocą pojedynczego termistora.
+- [ ] Implementacja i przetestowanie pojedynczej pętli sprzężenia zwrotnego.
+- [ ] Rozbudowa prototypu do trzech niezależnych kanałów sterowania i pomiaru temperatury.
+- [ ] Implementacja komunikacji szeregowej przez USB.
+- [ ] Implementacja funkcji after-cooling oraz obsługi stanów alarmowych.
+- [ ] Opracowanie aplikacji do zdalnego monitorowania i sterowania za pomocą Wi-Fi.
+- [ ] Wykonanie konstrukcji mechanicznej mocującej wentylatory.
+- [ ] Przeprowadzenie testów kompletnego systemu chłodzenia.
+

@@ -3,3 +3,10 @@ Microcontroller-based PWM controller for a 12 V server fan with OPC server integ
 ## Postępy prac
 ### Tydzień 9–15 listopada 2026 r.
 Opracowano wstępną koncepcję układu chłodzenia płytki, uwzględniając rozmieszczenie wentylatorów i czujników oraz sposób sterowania obrotami. Dobrano główne elementy prototypu oraz przygotowano schemat połączeń i orientacyjny kosztorys.
+### Tydzień 16-22 listopada 2026 r.
+W tym tygodniu nie były prowadzone żadne prace nad projektem
+### Tydzień 23-29 listopada 2026 r.
+Zmodyfikowano koncepcję układu pomiarowego, rezygnując z dodatkowego przetwornika ADC na rzecz wykorzystania trzech wejść analogowych dostępnych w Raspberry Pi Pico 2 WH. Ograniczono liczbę termistorów do trzech oraz ustalono ich rozmieszczenie na radiatorach chłodzonych elementów. Doprecyzowano założenia projektowe, dobrano konkretne modele komponentów oraz przygotowano szczegółową listę elementów wraz z kosztorysem i linkami do ofert.
+### Tydzień 30 listopada - 6 grudnia 2026 r.
+Dopracowano ostateczną koncepcję systemu chłodzenia oraz określono sposób realizacji poszczególnych funkcjonalności. Opracowano kompletny schemat elektryczny układu w środowisku KiCad. Obecnie oczekuje się na pozyskanie elementów niezbędnych do rozpoczęcia budowy prototypu, jego uruchomienia oraz testowania oprogramowania.
+

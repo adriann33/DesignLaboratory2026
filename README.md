@@ -3,12 +3,12 @@ Microcontroller-based PWM controller for a 12 V server fan with OPC server integ
 ## Aktualne cele projektowe
 
 - [x] Pozyskanie elementów niezbędnych do budowy prototypu.
-- [ ] Uruchomienie i przetestowanie sterowania pojedynczym wentylatorem za pomocą PWM.
-- [ ] Realizacja pomiaru rzeczywistej prędkości obrotowej wentylatora.
-- [ ] Uruchomienie i weryfikacja pomiaru temperatury za pomocą pojedynczego termistora.
-- [ ] Implementacja i przetestowanie pojedynczej pętli sprzężenia zwrotnego.
-- [ ] Rozbudowa prototypu do trzech niezależnych kanałów sterowania i pomiaru temperatury.
-- [ ] Implementacja komunikacji szeregowej przez USB.
+- [X] Uruchomienie i przetestowanie sterowania pojedynczym wentylatorem za pomocą PWM.
+- [X] Realizacja pomiaru rzeczywistej prędkości obrotowej wentylatora.
+- [X] Uruchomienie i weryfikacja pomiaru temperatury za pomocą pojedynczego termistora.
+- [X] Implementacja i przetestowanie pojedynczej pętli sprzężenia zwrotnego.
+- [ ] Rozbudowa prototypu do dwóch niezależnych kanałów sterowania i pomiaru temperatury.
+- [X] Implementacja komunikacji szeregowej przez USB.
 - [ ] Implementacja funkcji after-cooling oraz obsługi stanów alarmowych.
 - [ ] Opracowanie aplikacji do zdalnego monitorowania i sterowania za pomocą Wi-Fi.
 - [ ] Implementacja funkcji rejestrowania danych pomiarowych oraz ich eksportu do pliku CSV.
@@ -27,4 +27,7 @@ Zmodyfikowano koncepcję układu pomiarowego, rezygnując z dodatkowego przetwor
 Dopracowano ostateczną koncepcję systemu chłodzenia oraz określono sposób realizacji poszczególnych funkcjonalności. Opracowano kompletny schemat elektryczny układu w środowisku KiCad. Obecnie oczekuje się na pozyskanie elementów niezbędnych do rozpoczęcia budowy prototypu, jego uruchomienia oraz testowania oprogramowania.
 ### Tydzień 7-13 grudnia 2026 r.
 Zamówiono i odebrano elementy elektroniczne niezbędne do budowy prototypu. Obecnie oczekuje się na dostarczenie wentylatorów. Rozpoczęto również pierwsze prace nad aplikacją umożliwiającą zdalne monitorowanie parametrów oraz sterowanie układem chłodzenia za pośrednictwem Wi-Fi.
-
+### Tydzień 14-20 grudnia 2026 r.
+Zmontowano i uruchomiono prototyp pojedynczego kanału sterowania wentylatorem Fury SAI S12 PWM. Zweryfikowano poprawność działania układu tranzystorowego z BC547B, sterowania sygnałem PWM o częstotliwości 25 kHz, pomiaru rzeczywistej prędkości obrotowej oraz pomiaru temperatury za pomocą termistora NTC.
+Zaimplementowano dwa tryby pracy: ręczny, umożliwiający zmianę wypełnienia PWM za pomocą poleceń przesyłanych przez port szeregowy, oraz automatyczny, wykorzystujący sprzężenie zwrotne od temperatury. Przeprowadzono testy reakcji układu na zmianę temperatury, odłączenie czujnika, zatrzymanie i ponowny rozruch wentylatora. Wszystkie przeprowadzone testy zakończyły się pozytywnie.
+Zmierzony pobór prądu wentylatora przy napięciu zasilania 12 V i wypełnieniu PWM równym 100% wyniósł 140 mA. Zakończono weryfikację sprzętową pojedynczego kanału sterowania, co umożliwia rozpoczęcie prac nad rozbudową prototypu oraz pozostałymi funkcjonalnościami systemu.
